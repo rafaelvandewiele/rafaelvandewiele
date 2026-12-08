@@ -8,6 +8,7 @@ Building digital products under **Veyca**, with a focus on thoughtful engineerin
 
 [![Based in Belgium](https://img.shields.io/badge/based_in-Belgium-2ea44f?style=flat-square)](https://en.wikipedia.org/wiki/Belgium)
 [![GitHub](https://img.shields.io/badge/GitHub-rafaelvandewiele-181717?style=flat-square&logo=github)](https://github.com/rafaelvandewiele)
+[![Instagram](https://img.shields.io/badge/instagram-rafaelvandewiele-181717?style=flat-square&logo=instagram)](https://instagram.com/rafaelvandewiele)
 [![Veyca](https://img.shields.io/badge/Website-veyca.dev-111827?style=flat-square&logo=googlechrome&logoColor=white)](https://veyca.dev)
 
 </div>
