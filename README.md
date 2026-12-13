@@ -28,7 +28,7 @@ A political research and debate-preparation platform. Civori helps users explore
 
 `React` · `TypeScript` · `Supabase` · `Cloudflare`
 
-### [Swatchwell](https://swatchwell.veyca.dev/)
+### [Swatchwell](https://swatchwell.app/)
 A digital wardrobe and outfit-planning application designed to make managing clothing and planning outfits easier.
 
 `React` · `TypeScript` · `Expo` · `Supabase` · `Cloudflare`
@@ -63,7 +63,7 @@ The home for my projects and digital products. Veyca brings my work together und
 
 - **Veyca:** [veyca.dev](https://veyca.dev)
 - **GitHub:** [@rafaelvandewiele](https://github.com/rafaelvandewiele)
-- **Swatchwell:** [swatchwell.veyca.dev](https://swatchwell.veyca.dev/)
+- **Swatchwell:** [swatchwell.app](https://swatchwell.app/)
 
 ---
 
